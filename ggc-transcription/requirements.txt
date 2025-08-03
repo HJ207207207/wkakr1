@@ -1,0 +1,9 @@
+flask
+requests
+beautifulsoup4
+lxml
+pydub
+SpeechRecognition
+ffmpeg-python
+python-dotenv
+openai>=1.0.0
